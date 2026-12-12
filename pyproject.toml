@@ -2,7 +2,7 @@
 name = "flask-rest-jwt"
 version = "1.0.0"
 description = "A (very) basic Flask REST API example using JWT Authentication"
-authors = ["Toxe <toxe@toxe.net>"]
+authors = ["Toxe <er.shubhamkrsahu@gmail.com>"]
 license = "MIT"
 
 [tool.poetry.dependencies]
